@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: memirbot
+    runtime: docker
+    plan: free
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: CONVERT_JOBS
+        value: "1"

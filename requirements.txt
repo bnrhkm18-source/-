@@ -1,0 +1,3 @@
+kurigram
+tgcrypto
+pyrospeed==0.2.1
